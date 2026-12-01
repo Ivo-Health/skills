@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0
+
+- Added `assuric-documents`, basic guidance for editing our documents in Assuric: check the documents that refer to a changed or deleted document, keep them consistent, and say each thing in one document only.
+- `grill-me` is no longer treated as an unmodified copy. It was changed to let AI tools load it without being asked (`disable-model-invocation: false`), which failed the copied-skill check. It is now removed from `external-skills.lock.json`, so we maintain it ourselves and it will not be updated from upstream. Its Codex setting now matches (`allow_implicit_invocation: true`). The licence notice is updated. The check that copied skills are unmodified is unchanged.
+
 ## 0.6.3
 
 - Moved the Superpowers pin from v7.0.1 to v7.0.2 (`22f0b463e7a5`), in both the Claude and Codex catalogues. This release changes `brainstorming` so it asks fewer questions, asks why first and offers options with a recommendation. It removes child processes from the session-start hook, adds a PowerShell form of the hook command, makes the subagent-driven-development and executing-plans helper scripts stop when run outside a git repository, and moves test scenarios out of `systematic-debugging`. No new network calls or data sharing were found in the diff. The upstream diff must be reviewed by a team member before this is merged.

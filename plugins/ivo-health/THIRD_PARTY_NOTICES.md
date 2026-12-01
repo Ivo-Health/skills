@@ -1,8 +1,10 @@
 # Third-party notices
 
-The skills `grill-me` and `grilling` are copied unmodified from
-https://github.com/mattpocock/skills at commit c55ee46073ed923f86ce59a5eb3b6d895095d1b7.
-They are used under the MIT licence below.
+The skills `grill-me` and `grilling` come from https://github.com/mattpocock/skills.
+`grilling` is copied unmodified; its pinned commit is in `external-skills.lock.json`.
+`grill-me` was copied at commit c55ee46073ed923f86ce59a5eb3b6d895095d1b7 and has since been
+changed by Ivo Health so that AI tools can load it without being asked.
+Both are used under the MIT licence below.
 
 ```
 MIT License
