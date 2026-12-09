@@ -2,7 +2,7 @@
 
 ## 0.8.0
 
-- Added `coordinate-preview-branches`, for agents working on an Ivo Coordinate pull request with the `preview` label. Previews share the staging database, so it forbids schema changes and code that seeds data. It says to use the data already on staging, and where something new must be faked, to fake it in the service: hard-coded, then in memory, then in `IDistributedCache` with a per-preview key prefix. It also covers synthetic data, no new sends or jobs, using the existing components, and listing what is faked in the pull request.
+- Added `coordinate-preview-branches`, for agents working on an Ivo Coordinate pull request with the `preview` label. Previews share the staging database, so it forbids schema changes and code that seeds data. It says to use the data already on staging, and where something new must be faked, to fake it in the service: hard-coded, then in memory, then in `IDistributedCache` with a per-preview key prefix. It also covers synthetic data, no new sends or jobs, using the existing components,, listing what is faked in the pull request, and testing for speed: a couple of tests for the feature, run on their own, pushing as soon as the build passes and leaving the pull request as a draft.
 - Updated the copy of `grilling` to `1fffdf0c54d9`. Two one-line changes: it no longer tells the agent to keep asking questions while a sub-agent looks up facts, and a session is only done once every fact has been looked up. `grill-me` is unchanged upstream. Closes the "Upstream skill updates available" issue (#16).
 
 ## 0.7.0
