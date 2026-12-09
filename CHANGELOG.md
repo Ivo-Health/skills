@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+- `coordinate-preview-branches` now covers testing and pushing on a preview branch. It says to open a draft and push as soon as the build passes, to add a couple of tests that show the feature works and does not crash, to run only those tests with a filter rather than the full suite, and to leave the pull request as a draft unless the person asks to mark it ready.
+
 ## 0.8.0
 
 - Added `coordinate-preview-branches`, for agents working on an Ivo Coordinate pull request with the `preview` label. Previews share the staging database, so it forbids schema changes and code that seeds data. It says to use the data already on staging, and where something new must be faked, to fake it in the service: hard-coded, then in memory, then in `IDistributedCache` with a per-preview key prefix. It also covers synthetic data, no new sends or jobs, using the existing components, and listing what is faked in the pull request.

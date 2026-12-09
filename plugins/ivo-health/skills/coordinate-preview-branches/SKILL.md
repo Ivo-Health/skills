@@ -77,6 +77,15 @@ Mark every fake with `// PREVIEW ONLY: replaces <what>`. Some previews are throw
 - Follow `src/web/AGENTS.md`.
 - Use the `nhs-writing-style` skill for any text on screen.
 
+## Testing and pushing
+
+The aim is a working preview quickly. A preview builds on draft pull requests too.
+
+1. Open the pull request as a draft and push as soon as `dotnet build src/web/Ivo.slnx` passes. Push again after each change that builds, so the preview stays current.
+2. Add a couple of tests that show the feature works and does not crash: for example, a bUnit test that the new page section renders, and one for the service method behind it. Follow the test conventions in `src/web/AGENTS.md`.
+3. Run only the tests you added, with a filter, such as `dotnet test src/web/Ivo.slnx --filter "FullyQualifiedName~PreferredVisitTime"`. Do not run the full suite.
+4. Leave the pull request as a draft unless the person asks you to mark it ready. Marking it ready starts the full CI run.
+
 ## Before you hand over
 
 In the pull request description, list each thing that is faked, how and where. Remind the person to remove the `preview` label when they have finished with the preview, which deletes it.
