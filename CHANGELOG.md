@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.1
+
+- Moved the Superpowers pin from v7.0.2 to v7.1.0 (`522986dabe61`), in both the Claude and Codex catalogues. In this release, `brainstorming` asks fewer questions and lets small fixes skip the design document and plan once the person approves the change shown to them. `subagent-driven-development` and `executing-plans` start a new branch when run from `main` or `master`. `finishing-a-development-branch` asks before removing a worktree with uncommitted files. `diagnosing-superpowers` now scrubs private details from GitHub issue drafts and keeps search terms generic. The session-start hook can now run under `sh`. No new network calls or data sharing were found in the diff. The upstream diff must be reviewed by a team member before this is merged.
+- Closes the "Upstream skill updates available" issue (#19).
+
 ## 0.9.0
 
 - `coordinate-preview-branches` now covers testing and pushing on a preview branch. It says to open a draft and push as soon as the build passes, to add a couple of tests that show the feature works and does not crash, to run only those tests with a filter rather than the full suite, and to leave the pull request as a draft unless the person asks to mark it ready.
